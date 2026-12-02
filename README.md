@@ -6,9 +6,7 @@
   </a>
 </p>
 
----
 
-```bash
 gokul@github:~$ whoami
 Gokulapriyan — 2nd-year engineering student
 
@@ -21,9 +19,7 @@ gokul@github:~$ cat now.txt
 > Learning ethical hacking (NPTEL) and networking
 > Strengthening Python, data structures & DSA problem solving
 > Working on cybersecurity + ML mini projects
-```
 
----
 
 ## 🛠 Skills
 
@@ -34,17 +30,17 @@ gokul@github:~$ cat now.txt
 | **Data / ML** | Pandas · NumPy · scikit-learn *(learning)* |
 | **Tools** | Git · GitHub · Linux · VS Code |
 
----
+
 
 ## 📂 Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [`project-one`](https://github.com/Avenash005/REPO-NAME) | One-line description | Python |
-| [`project-two`](https://github.com/Avenash005/REPO-NAME) | One-line description | Python · ML |
-| [`project-three`](https://github.com/Avenash005/REPO-NAME) | One-line description | C / Java |
+| [project-one](https://github.com/Gokul1527/SharedLabIncidentReviewer) | Explainable Access Control & Anomaly Monitor for Shared Campus Computing Labs | Python |
+| [project-two](https://github.com/Gokul1527/CareSight) | Healthcare monitoring demo | 
+| [project-three](https://github.com/Gokul1527/QueryMindAI) | Natural Language Database Assistant| 
 
----
+
 
 ## 🏆 Hackathons & Learning
 
